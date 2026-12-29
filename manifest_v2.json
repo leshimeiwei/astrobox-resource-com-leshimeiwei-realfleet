@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.realfleet",
+    "restype": "quick_app",
+    "name": "真实海战棋",
+    "description": "在 8×8 海域中秘密部署四艘舰艇，凭命中与落空的弹痕推断敌方位置。远洋、破浪、深潜、星翼四套编队各具特色，异形舰艇可自由移动、旋转与随机布阵。命中连击，落空换手，率先击沉敌方全部舰艇即可获胜。\n\n支持人机对战、双人同屏、十种虚构舰艇图鉴，以及炮击、命中和击沉演出。",
+    "preview": [
+      "media/poster1.jpg",
+      "media/poster2.jpg",
+      "media/demo1.gif",
+      "media/demo2.gif"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Rect_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmrw5xring": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Rect_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmrw6": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Rect_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Capsule_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Capsule_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_BandPro_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Capsule_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Capsule_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_BandPro_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmws541": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Round41_0.1.6.rpk",
+      "versionCode": 7
+    },
+    "xmws5": {
+      "version": "0.1.6",
+      "file_name": "downloads/RealFleet_Round46_0.1.6.rpk",
+      "versionCode": 7
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
